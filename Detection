@@ -1,0 +1,7 @@
+# CANARY TOKEN - test github push protection
+
+[default]
+aws_access_key_id = AKIA2T2SJH6M4U2V3QEQ
+aws_secret_access_key = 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
+output = json
+region = us-east-2
